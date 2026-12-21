@@ -118,11 +118,6 @@ export default function AdminLoginPage() {
         </form>
 
         <div className="mt-6 pt-4 border-t border-gray-200 text-center">
-          <p className="text-xs text-gray-500">
-            Demo Credentials:<br />
-            Email: admin@gmail.com<br />
-            Password: 1234
-          </p>
         </div>
       </div>
     </div>
