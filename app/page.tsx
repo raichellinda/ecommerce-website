@@ -146,9 +146,6 @@ export default function LoginPage() {
                 <Shield className="h-4 w-4" />
                 <span>Admin Dashboard</span>
               </Link>
-              <p className="text-xs text-gray-400 text-center">
-                Admin credentials: admin@gmail.com / 1234
-              </p>
             </div>
           </div>
         </div>
